@@ -97,6 +97,10 @@ code.desc{font-family:inherit;font-stretch:70%;font-weight:800;letter-spacing:.0
 footer.site{background:var(--ink);color:var(--paper);padding:40px 0 48px;font-size:15px}
 footer.site p{margin:0 0 6px}
 footer.site a{color:var(--sun)}
+/* Instagram glyph: official Meta file, 29px minimum, clear space of half its size */
+footer.site .ig-line{margin:15px 0}
+footer.site .ig{display:inline-flex;align-items:center;gap:15px}
+footer.site .ig-glyph{width:29px;height:29px;flex:none}
 footer.site nav{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 22px}
 footer.site nav a{color:var(--paper);font-weight:700}
 
