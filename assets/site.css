@@ -7,6 +7,7 @@
   --tangerine:#FF9147;
   --periwinkle:#A9B8FF;
   --flamingo:#FF9ED8;
+  --mint:#7EE0A8;
   --line:3px solid var(--ink);
   --shadow:6px 6px 0 var(--ink);
   --radius:8px;
@@ -70,11 +71,12 @@ nav.site a:hover,nav.site a[aria-current="page"]{border-color:var(--ink);backgro
 section.products{padding:80px 0 96px}
 section.products > .wrap > h2{font-weight:900;font-stretch:125%;font-size:clamp(30px,3.6vw,44px);letter-spacing:-.02em;line-height:1.05;margin:0 0 12px}
 section.products > .wrap > p{font-size:19px;margin:0 0 40px;max-width:56ch}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
 .product{border:var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px 26px 26px;display:flex;flex-direction:column}
 .product.tc{background:var(--tangerine)}
 .product.ostler{background:var(--periwinkle)}
 .product.bgc{background:var(--flamingo)}
+.product.td{background:var(--mint)}
 .product h3{font-weight:900;font-stretch:115%;font-size:30px;line-height:1.02;letter-spacing:-.02em;margin:0 0 10px}
 .product .for{font-weight:700;font-size:16px;margin:0 0 16px}
 .product p{margin:0 0 20px}
